@@ -99,7 +99,6 @@ export const EDUCATION = [
     school: 'H.N.B Garhwal University',
     degree: 'MBA in Human Resource Management',
     period: '2024 — 2026',
-    score: 'Pursuing',
     status: 'Current',
     location: 'Srinagar Garhwal, Uttarakhand',
     description:

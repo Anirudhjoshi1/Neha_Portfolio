@@ -119,9 +119,11 @@ function TimelineItem({ item, index }) {
               >
                 {isCurrent && <Sparkles size={12} />} {item.status}
               </span>
-              <span className="rounded-full border border-navy-200 px-3 py-1 text-xs font-bold text-navy-600 dark:border-navy-700 dark:text-navy-200">
-                {item.score}
-              </span>
+              {item.score && (
+                <span className="rounded-full border border-navy-200 px-3 py-1 text-xs font-bold text-navy-600 dark:border-navy-700 dark:text-navy-200">
+                  {item.score}
+                </span>
+              )}
             </div>
 
             <p className={`mt-3 inline-block bg-gradient-to-r ${accent.text} bg-clip-text text-xs font-bold uppercase tracking-wider text-transparent`}>
