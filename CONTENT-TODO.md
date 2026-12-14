@@ -6,11 +6,11 @@ a real HR portfolio. Everything lives in [`src/data/content.js`](src/data/conten
 unless noted.
 
 ## 1. Verify the facts I filled in (important — some are assumptions)
-- [ ] **Education dates** — I guessed the years. Confirm/correct:
-  - Class 10 (Rainbow Public School): `2017 — 2018`
-  - Class 12 (Shri Guru Ram Rai): `2019 — 2020`
-  - B.Com (HNB Garhwal): `2020 — 2023`
-  - MBA HR (HNB Garhwal): `2023 — Present`
+- [x] **Education dates** — confirmed:
+  - Class 10 (Rainbow Public School): `2018 — 2019`
+  - Class 12 (Shri Guru Ram Rai): `2020 — 2021`
+  - B.Com (HNB Garhwal): `2021 — 2024`
+  - MBA HR (HNB Garhwal): `2024 — 2026`
 - [ ] **Skill percentages** (Technical & Soft) — these are estimates, adjust to taste.
 - [ ] **Language ratings** — Speaking/Reading/Writing dots and the fluency %.
 - [ ] **About card text** and the **career objective** — reword in her own voice.

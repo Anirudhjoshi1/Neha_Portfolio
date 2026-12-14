@@ -98,7 +98,7 @@ export const EDUCATION = [
   {
     school: 'H.N.B Garhwal University',
     degree: 'MBA in Human Resource Management',
-    period: '2023 — Present',
+    period: '2024 — 2026',
     score: 'Pursuing',
     status: 'Current',
     location: 'Srinagar Garhwal, Uttarakhand',
@@ -109,7 +109,7 @@ export const EDUCATION = [
   {
     school: 'H.N.B Garhwal University',
     degree: 'Bachelor of Commerce (B.Com)',
-    period: '2020 — 2023',
+    period: '2021 — 2024',
     score: '67%',
     status: 'Completed',
     location: 'Srinagar Garhwal, Uttarakhand',
@@ -120,7 +120,7 @@ export const EDUCATION = [
   {
     school: 'Shri Guru Ram Rai Public School',
     degree: 'Class 12 — CBSE (Commerce)',
-    period: '2019 — 2020',
+    period: '2020 — 2021',
     score: '77%',
     status: 'Completed',
     location: 'Uttarakhand',
@@ -131,7 +131,7 @@ export const EDUCATION = [
   {
     school: 'Rainbow Public School',
     degree: 'Class 10 — CBSE',
-    period: '2017 — 2018',
+    period: '2018 — 2019',
     score: '73%',
     status: 'Completed',
     location: 'Uttarakhand',
